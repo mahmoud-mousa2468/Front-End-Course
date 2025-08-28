@@ -1,0 +1,124 @@
+*{
+font-family:"Varela Round" ;
+    margin: 0px;
+    padding: 0px;
+}
+section{
+    background-color: #C1C6C4;
+    padding:50px 0 ;
+    height: 100vh;
+}
+.title h2,span{
+    color: green;
+    margin-bottom: 10px;
+}
+.item{
+    width: 33.333%;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    float: left;
+}
+img{
+    width: 100%;
+    display: block;
+    transition: transform 1s 1.3s;
+    -webkit-transition: transform 1s 1.3s;
+    -moz-transition: transform 1s 1.3s;
+    -ms-transition: transform 1s 1.3s;
+    -o-transition: transform 1s 1.3s;
+}
+
+.caption{
+    text-align: center;
+    position: absolute;
+    opacity: 0;
+    background-color: rgba(0,0,0, 0.7);
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    transition: transform 1s , opacity 1s ;
+    -webkit-transition: transform 1s , opacity 1s ;
+    -moz-transition: transform 1s , opacity 1s ;
+    -ms-transition: transform 1s , opacity 1s ;
+    -o-transition: transform 1s , opacity 1s ;
+}
+.caption h2{
+    padding-block: 10px;
+    background-color: aqua;
+    transition: transform 1s 1.3s;
+    transform: translateX(120%);
+    -webkit-transform: translateX(120%);
+    -moz-transform: translateX(120%);
+    -ms-transform: translateX(120%);
+    -o-transform: translateX(120%);
+    -webkit-transition: transform 1s 1.3s;
+    -moz-transition: transform 1s 1.3s;
+    -ms-transition: transform 1s 1.3s;
+    -o-transition: transform 1s 1.3s;
+}
+.caption p{
+    padding:10px 70px;
+    transition: transform 1s 1.5s;
+    transform: translateX(120%);
+    -webkit-transform: translateX(120%);
+    -moz-transform: translateX(120%);
+    -ms-transform: translateX(120%);
+    -o-transform: translateX(120%);
+    -webkit-transition: transform 1s 1.5s;
+    -moz-transition: transform 1s 1.5s;
+    -ms-transition: transform 1s 1.5s;
+    -o-transition: transform 1s 1.5s;
+}
+.clear-fix{
+    clear: both;
+}
+.item:hover img{
+    transform: scale(1.3);
+    -webkit-transform: scale(1.3);
+    -moz-transform: scale(1.3);
+    -ms-transform: scale(1.3);
+    -o-transform: scale(1.3);
+}
+
+.item:hover .caption {
+    opacity: 0.7;
+    transform:rotate(360deg)  ;
+    -webkit-transform:rotate(360deg)  ;
+    -moz-transform:rotate(360deg)  ;
+    -ms-transform:rotate(360deg)  ;
+    -o-transform:rotate(360deg)  ;
+}
+.item:hover h2,.item:hover p{
+    transform: translateX(0);
+    -webkit-transform: translateX(0);
+    -moz-transform: translateX(0);
+    -ms-transform: translateX(0);
+    -o-transform: translateX(0);
+}
+.nav-bar{
+    padding: 20px 70px;
+}
+.nav-bar span a{
+    color: red;
+    text-decoration: none;
+    font-size: 50px;
+    font-weight: 700;
+    float: left;
+}
+.nav-bar .nav-menu {
+    float: right;
+    list-style: none;
+    padding: 20px 10px;
+}
+.nav-bar .nav-menu li{
+    display: inline-block;
+    margin-inline: 10px;
+    font-size: 25px;
+    font-weight: 700;
+}
+.nav-bar .nav-menu li a{
+    color: red;
+    text-decoration: none;
+}
